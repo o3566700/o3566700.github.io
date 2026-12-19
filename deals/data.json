@@ -1,7 +1,35 @@
 {
  "board": "Lifeismoney",
- "updated": "2026-12-19T09:14:58+00:00",
+ "updated": "2026-12-19T15:01:29+00:00",
  "posts": [
+  {
+   "id": "M.1797673153.A.012",
+   "title": "[情報] 加入江粉明年免費獲得江賢二藝術園區門票",
+   "category": "情報",
+   "reply": false,
+   "push": 2,
+   "author": "finhisky",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797673153.A.012.html",
+   "ts": 1797673153,
+   "snippet": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A:義工 終身？每年免費一張門票 價值超過2萬耶 有沒有這麼爽 如果人滿為患 ... 會不會重新定義終身 XD",
+   "period": "",
+   "links": []
+  },
+  {
+   "id": "M.1797672554.A.460",
+   "title": "[情報] 12/21-12/27汽、柴油價格維持不調整 國內油價已32度凍漲",
+   "category": "情報",
+   "reply": false,
+   "push": 10,
+   "author": "laptic",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797672554.A.460.html",
+   "ts": 1797672554,
+   "snippet": "Q: 文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A: No 情報來源： 台灣中油公司今(19)日宣布，自下週一(21日)凌晨零時起至12月27日晚上12時止，汽、柴 油價格維持不調整，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛 汽油每公升34.7元、超級柴油每公升29.9元。 國際能源總署（IEA）12月中旬公布油市分析報告調降明（117）年全球石油預估過剩量， 中東海域油輪遇",
+   "period": "",
+   "links": [
+    "https://www.cpc.com.tw/News_Content/26/54779"
+   ]
+  },
   {
    "id": "M.1797668931.A.C26",
    "title": "Fw: [公告] 帳號系統更新",
@@ -35,7 +63,7 @@
    "title": "[情報] 壽山動物園 扮老虎免費入園",
    "category": "情報",
    "reply": false,
-   "push": 67,
+   "push": 74,
    "author": "medama",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797610211.A.895.html",
    "ts": 1797610211,
@@ -50,7 +78,7 @@
    "title": "[情報] Line禮物 32-20",
    "category": "情報",
    "reply": false,
-   "push": 13,
+   "push": 16,
    "author": "AlwaysMissU",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797608355.A.961.html",
    "ts": 1797608355,
@@ -78,7 +106,7 @@
    "title": "[情報] 捷運點1 捷米x碰碰狐",
    "category": "情報",
    "reply": false,
-   "push": 11,
+   "push": 14,
    "author": "dylon208",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797565932.A.3C6.html",
    "ts": 1797565932,
@@ -188,7 +216,7 @@
    "title": "[情報] 萊爾富限時/7-11超值/全家康康 12/16~22",
    "category": "情報",
    "reply": false,
-   "push": 18,
+   "push": 20,
    "author": "jeff888chang",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797470701.A.E3B.html",
    "ts": 1797470701,
@@ -679,7 +707,7 @@
    "title": "[情報] 蝦皮直營 GTA6 1720元",
    "category": "情報",
    "reply": false,
-   "push": 42,
+   "push": 43,
    "author": "kme6833291",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797054332.A.BE5.html",
    "ts": 1797054332,
@@ -2680,32 +2708,6 @@
    "links": [
     "https://www.facebook.com/share/1JLy96qw77/"
    ]
-  },
-  {
-   "id": "M.1795100474.A.CBE",
-   "title": "[情報] 酷澎 觸控MacBook pro 16吋 特價",
-   "category": "情報",
-   "reply": false,
-   "push": 21,
-   "author": "jensonche",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795100474.A.CBE.html",
-   "ts": 1795100474,
-   "snippet": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A:無 確認是觸控款式的16吋，大家可以比較看看",
-   "period": "",
-   "links": []
-  },
-  {
-   "id": "M.1795096837.A.632",
-   "title": "[情報] 台中 台南 壽星優惠",
-   "category": "情報",
-   "reply": false,
-   "push": 3,
-   "author": "NEWOLD",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795096837.A.632.html",
-   "ts": 1795096837,
-   "snippet": "台南 一個圓鍋吃到飽 壽星當日免費 可以一個人去 要前一天訂位 台中 一頭牛燒肉 免費10oz肋眼牛排 詳見fb",
-   "period": "",
-   "links": []
   }
  ]
 }
