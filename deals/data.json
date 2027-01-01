@@ -1,13 +1,26 @@
 {
  "board": "Lifeismoney",
- "updated": "2027-01-01T17:25:57+00:00",
+ "updated": "2027-01-01T23:39:02+00:00",
  "posts": [
+  {
+   "id": "M.1798833422.A.9D8",
+   "title": "[討論] 贈送Friday影音 單片券序號",
+   "category": "討論",
+   "reply": false,
+   "push": 2,
+   "author": "sabinetw",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798833422.A.9D8.html",
+   "ts": 1798833422,
+   "snippet": "",
+   "period": "",
+   "links": []
+  },
   {
    "id": "M.1798796605.A.43A",
    "title": "[情報] Uber Eats 1月週三自取五折",
    "category": "情報",
    "reply": false,
-   "push": 5,
+   "push": 6,
    "author": "sin70",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798796605.A.43A.html",
    "ts": 1798796605,
@@ -20,7 +33,7 @@
    "title": "[情報] 家樂福 LP 8%",
    "category": "情報",
    "reply": false,
-   "push": 7,
+   "push": 8,
    "author": "finhisky",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789921.A.09D.html",
    "ts": 1798789921,
@@ -33,7 +46,7 @@
    "title": "[情報] 蝦皮7-11商品卡",
    "category": "情報",
    "reply": false,
-   "push": 50,
+   "push": 54,
    "author": "chiu",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789491.A.A6C.html",
    "ts": 1798789491,
@@ -357,7 +370,7 @@
    "title": "[情報] 淘寶部分家具免運費",
    "category": "情報",
    "reply": false,
-   "push": 82,
+   "push": 83,
    "author": "waitsomeone",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798540613.A.29A.html",
    "ts": 1798540613,
@@ -2786,19 +2799,6 @@
    "ts": 1796272661,
    "snippet": "【活動名稱】：熊貓pro專屬 拉亞泰奶豆漿免費 【廠商名稱】：熊貓foodpanda 【活動時間】：2026/12/03～2026/12/09 泰奶豆漿 2026/12/10～2026/12/16 泰奶生甜甜圈 擇一兌換 【活動內容】： 輸入優惠碼【拉亞請你吃】 優惠碼有效至 2026/12/16 23:59 止 此優惠僅適用【PRO 專屬：0 元自取專區】專區之餐點",
    "period": "活動時間】：2026/12/03～2026/12/09 泰奶豆漿",
-   "links": []
-  },
-  {
-   "id": "M.1796234552.A.02A",
-   "title": "[情報] 權喜原 全家買一送一滿500送50",
-   "category": "情報",
-   "reply": false,
-   "push": 17,
-   "author": "medama",
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796234552.A.02A.html",
-   "ts": 1796234552,
-   "snippet": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A:美少女啦啦隊跟粉絲的關係 37權喜原 9金娜妍 12/4~12/8 買一送一 立頓熱帶水果風味氣泡茶（原價35） 紅豆薏仁水（原價35） 可口可樂纖維十（原價35） 曠世奇派提拉米蘇雪糕（原價49） 蜜桃山茶花金萱奶蓋雪糕（原價49） 辛香菇杯麵（原價49） 買二送二 金萱二十七（原價30） 週一～週四全店累積消費500元 週日贈50元購物金 用jcb悠遊卡買",
-   "period": "",
    "links": []
   }
  ]
